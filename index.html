@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — Karoo Transcritor de Áudio</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+    color: #1a1a1a;
+    line-height: 1.65;
+    background: #fff;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 8px;
+  }
+  .logo {
+    width: 44px; height: 44px;
+    background: #E6F1FB;
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  h1 { font-size: 24px; font-weight: 700; margin: 0; }
+  .subtitle { color: #666; font-size: 14px; margin-top: 2px; }
+  .updated { color: #888; font-size: 13px; margin: 24px 0 32px; padding-bottom: 20px; border-bottom: 1px solid #eee; }
+  h2 { font-size: 17px; font-weight: 600; margin: 32px 0 10px; color: #111; }
+  p { margin: 0 0 14px; font-size: 15px; color: #333; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; font-size: 15px; color: #333; }
+  .highlight {
+    background: #f0f7ff;
+    border: 1px solid #B5D4F4;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 18px 0;
+    font-size: 14px;
+  }
+  .highlight strong { color: #185FA5; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border: 1px solid #e0e0e0; }
+  th { background: #f7f7f7; font-weight: 600; }
+  footer { margin-top: 50px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; color: #888; }
+  a { color: #185FA5; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+      <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+      <line x1="12" y1="19" x2="12" y2="23"/>
+      <line x1="8" y1="23" x2="16" y2="23"/>
+    </svg>
+  </div>
+  <div>
+    <h1>Karoo Transcritor de Áudio</h1>
+    <p class="subtitle">Política de Privacidade</p>
+  </div>
+</header>
+
+<p class="updated">Última atualização: 19 de junho de 2026</p>
+
+<p>
+  Esta política de privacidade descreve como a extensão <strong>Karoo Transcritor de Áudio</strong>
+  ("a Extensão") lida com dados ao ser utilizada nos navegadores Google Chrome e Microsoft Edge.
+  A Extensão foi desenvolvida para uso interno por equipes de atendimento ao cliente que utilizam
+  a plataforma Karoo One (onechat.karoo.com.br), com o objetivo de transcrever automaticamente
+  mensagens de áudio recebidas via WhatsApp.
+</p>
+
+<h2>O que a Extensão faz</h2>
+<p>
+  A Extensão adiciona um botão "Transcrever" às mensagens de áudio dentro da plataforma Karoo One.
+  Ao ser acionado, o áudio correspondente é enviado à API do Google Gemini (Google LLC), que retorna
+  uma transcrição em texto exibida diretamente na interface da conversa.
+</p>
+
+<h2>Dados que a Extensão acessa</h2>
+<table>
+  <tr><th>Dado</th><th>Finalidade</th><th>Onde fica armazenado</th></tr>
+  <tr>
+    <td>Chave de API do Google Gemini</td>
+    <td>Autenticar as chamadas de transcrição</td>
+    <td>Armazenamento local do navegador (<code>chrome.storage.local</code>), nunca enviado a servidores da Extensão</td>
+  </tr>
+  <tr>
+    <td>Conteúdo de áudio das mensagens do Karoo</td>
+    <td>Gerar a transcrição em texto</td>
+    <td>Processado em tempo real pela API do Google Gemini; não é armazenado pela Extensão</td>
+  </tr>
+  <tr>
+    <td>URLs de requisições de rede dentro do domínio karoo.com.br</td>
+    <td>Localizar o arquivo de áudio a ser transcrito</td>
+    <td>Processado apenas em memória, durante a sessão ativa; não é armazenado nem transmitido a terceiros</td>
+  </tr>
+</table>
+
+<div class="highlight">
+  <strong>Importante:</strong> a Extensão não possui servidores próprios. Não há coleta, armazenamento
+  ou venda de dados pela Extensão ou por seus desenvolvedores. Os únicos dados transmitidos saem
+  diretamente do navegador do usuário para a API oficial do Google Gemini, sob os
+  <a href="https://ai.google.dev/gemini-api/terms" target="_blank">Termos de Serviço do Google Gemini</a>.
+</div>
+
+<h2>Compartilhamento de dados com terceiros</h2>
+<p>
+  O único terceiro envolvido no funcionamento da Extensão é o <strong>Google LLC</strong>, por meio
+  da API pública do Gemini, utilizada exclusivamente para a finalidade de transcrição de áudio em texto.
+  A Extensão não compartilha, vende ou transfere dados para qualquer outra empresa, anunciante ou serviço
+  de análise (analytics).
+</p>
+
+<h2>O que a Extensão NÃO faz</h2>
+<ul>
+  <li>Não coleta dados pessoais identificáveis (nome, e-mail, endereço, etc.)</li>
+  <li>Não coleta dados de saúde, financeiros ou de autenticação de terceiros</li>
+  <li>Não rastreia o histórico de navegação do usuário</li>
+  <li>Não monitora cliques, posição do mouse ou atividade fora da plataforma Karoo</li>
+  <li>Não utiliza os dados para fins de avaliação de crédito ou concessão de empréstimos</li>
+  <li>Não executa código remoto — todo o código está empacotado dentro da própria extensão</li>
+</ul>
+
+<h2>Permissões utilizadas</h2>
+<ul>
+  <li><strong>storage</strong> — armazenar localmente a chave de API do Gemini fornecida pelo próprio usuário.</li>
+  <li><strong>webRequest</strong> — identificar, dentro do site karoo.com.br, a URL temporária do áudio a ser transcrito.</li>
+  <li><strong>Acesso a host (karoo.com.br)</strong> — inserir o botão de transcrição na interface do Karoo.</li>
+  <li><strong>Acesso a host (generativelanguage.googleapis.com)</strong> — enviar o áudio à API do Gemini e receber a transcrição.</li>
+</ul>
+
+<h2>Retenção de dados</h2>
+<p>
+  A Extensão não mantém histórico de áudios ou transcrições após o fechamento da aba do navegador,
+  com exceção da chave de API do Gemini, que permanece salva localmente até que o usuário a remova
+  manualmente ou desinstale a Extensão.
+</p>
+
+<h2>Direitos do usuário</h2>
+<p>
+  O usuário pode, a qualquer momento, remover sua chave de API armazenada localmente acessando o
+  popup da Extensão, ou revogar permissões e desinstalar a Extensão diretamente pelo navegador
+  (<code>chrome://extensions</code> ou <code>edge://extensions</code>).
+</p>
+
+<h2>Alterações nesta política</h2>
+<p>
+  Esta política pode ser atualizada periodicamente para refletir mudanças na Extensão ou em requisitos
+  legais. A data da última atualização está indicada no topo desta página.
+</p>
+
+<h2>Contato</h2>
+<p>
+  Para dúvidas sobre esta política de privacidade, entre em contato através do canal de suporte
+  interno da equipe responsável pela Extensão.
+</p>
+
+<footer>
+  Karoo Transcritor de Áudio — Extensão de uso interno para transcrição de mensagens de áudio via API Google Gemini.
+</footer>
+
+</body>
+</html>
